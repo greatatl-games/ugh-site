@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://greatatl.info/sitemap.xml
